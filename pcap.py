@@ -1,11 +1,3 @@
-#!/usr/bin/env python3
-"""
-PCAP Analyzer — HTTP Threat Detection
-Author: Supreeth Shirolkar
-Description: Parses a PCAP file to extract HTTP traffic, identify suspicious
-             requests, and surface potential IOCs for SOC investigation.
-MITRE ATT&CK: T1190, T1036.007, T1059, TA0011
-"""
 
 import sys
 import asyncio
